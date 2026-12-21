@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Interview Prep</title>
+<meta name="theme-color" content="#3D6DAE">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Interview Prep">
+<meta name="robots" content="noindex,nofollow">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{--bg:#F4F7FB;--card:#fff;--ink:#1A1A1A;--mut:#555;--blue:#3D6DAE;--pale:#E3ECF7;--bar:#A2BDE3;--deep:#1F3F6B;--line:#d7e0ec;--warn:#C2610C}
+@media(prefers-color-scheme:dark){:root{--bg:#0F1724;--card:#182235;--ink:#EDF2FA;--mut:#A9B6CB;--pale:#22324D;--bar:#2D4A75;--deep:#B7CEF0;--line:#2A3A55;--warn:#F0A04B}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;padding-bottom:calc(70px + env(safe-area-inset-bottom))}
+header{background:var(--blue);color:#fff;padding:calc(14px + env(safe-area-inset-top)) 16px 14px;position:sticky;top:0;z-index:5}
+header h1{margin:0;font-size:20px}header p{margin:2px 0 0;font-size:13px;opacity:.9}
+main{max-width:720px;margin:0 auto;padding:12px}
+.bar{position:sticky;top:calc(64px + env(safe-area-inset-top));background:var(--bg);padding:4px 0 8px;z-index:4}
+input[type=search]{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;font-size:16px;background:var(--card);color:var(--ink)}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:8px 0 2px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;font-size:14px}
+.chip.on{background:var(--blue);color:#fff;border-color:var(--blue)}
+.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0 0 10px;color:inherit;text-decoration:none}
+.card .ct{display:flex;gap:8px;align-items:center}.card b{font-size:16px;color:var(--deep)}
+.card p{margin:6px 0 0;font-size:14px;color:var(--ink)}.org{font-size:13px;color:var(--mut)}
+.ok{margin-left:auto;color:#2E8B57;font-weight:700}.fl{margin-left:auto;width:10px;height:10px;border-radius:50%;background:var(--warn);flex:none}
+.card .ok+.fl{margin-left:6px}
+.sm p{font-size:13px;color:var(--mut)}
+.empty{color:var(--mut);text-align:center;padding:30px}
+.back{display:inline-block;color:var(--blue);text-decoration:none;font-size:16px;padding:4px 0 8px}
+.dh h2{margin:0 0 2px;font-size:22px;color:var(--deep)}.chips2{margin:8px 0}.tg{display:inline-block;background:var(--pale);color:var(--deep);border-radius:999px;padding:2px 10px;font-size:12px;margin:0 6px 6px 0}
+.say-box{background:var(--blue);color:#fff;border-radius:12px;padding:12px 14px;margin:6px 0 12px;font-size:15px}.say-box small{display:block;opacity:.85;text-transform:uppercase;letter-spacing:.06em;font-size:11px;margin-bottom:4px}
+.seg{display:flex;background:var(--pale);border-radius:10px;padding:3px;margin-bottom:10px}.seg button{flex:1;border:0;background:none;padding:9px;border-radius:8px;font-size:15px;font-weight:600;color:var(--deep)}.seg .on{background:var(--card);box-shadow:0 1px 3px rgba(0,0,0,.15)}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-bottom:8px}
+section h3{margin:0 0 4px;font-size:15px;color:var(--deep);display:flex;align-items:center;gap:8px}
+section h3 i{font-style:normal;background:var(--blue);color:#fff;width:24px;height:24px;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;font-size:13px;flex:none}
+section p,section ul{margin:4px 0}section ul{padding-left:20px}.say{font-weight:600}
+.flag{border-left:4px solid var(--warn);background:var(--card);padding:8px 12px;border-radius:8px;margin:10px 0;font-size:14px}
+.lnk a{color:var(--blue)}
+.nl{display:block;font-size:13px;color:var(--mut);margin-top:10px}textarea{display:block;width:100%;min-height:90px;margin-top:4px;padding:10px;border:1px solid var(--line);border-radius:10px;font:16px/1.4 inherit;background:var(--card);color:var(--ink)}
+.pr{width:100%;margin-top:10px;padding:12px;border:1px solid var(--blue);background:var(--card);color:var(--blue);border-radius:10px;font-size:16px;font-weight:600}.pr.on{background:#2E8B57;border-color:#2E8B57;color:#fff}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 14px;margin-bottom:10px}
+summary{padding:10px 0;font-weight:600;color:var(--deep);list-style:none;cursor:pointer}summary::-webkit-details-marker{display:none}summary:after{content:"+";float:right;color:var(--blue)}details[open] summary:after{content:"\2212"}
+details p,details li{font-size:15px}.tip{color:var(--mut);font-style:italic}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:6}
+nav a{flex:1;text-align:center;padding:12px 0;text-decoration:none;color:var(--mut);font-size:14px;font-weight:600}nav a.on{color:var(--blue);box-shadow:inset 0 3px 0 var(--blue)}
+</style></head>
+<body>
+<header><h1>Interview Prep</h1><p>Melbourne Polytechnic, 14 Jan 2027</p></header>
+<main id="main"></main>
+<nav><a href="#/" data-v="stories">Stories</a><a href="#/q" data-v="q">Questions</a><a href="#/prep" data-v="prep">Prep</a></nav>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>
